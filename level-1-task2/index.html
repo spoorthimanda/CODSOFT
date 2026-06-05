@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Learning Hub</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(-45deg,#0f172a,#2563eb,#8b5cf6,#06b6d4);
+background-size:400% 400%;
+animation:gradientBG 12s ease infinite;
+overflow-x:hidden;
+}
+
+@keyframes gradientBG{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.circles{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+overflow:hidden;
+z-index:-1;
+}
+
+.circles span{
+position:absolute;
+display:block;
+border-radius:50%;
+background:rgba(255,255,255,.15);
+animation:float 20s linear infinite;
+}
+
+.circles span:nth-child(1){
+width:120px;
+height:120px;
+left:10%;
+animation-duration:18s;
+}
+
+.circles span:nth-child(2){
+width:180px;
+height:180px;
+left:30%;
+animation-duration:22s;
+}
+
+.circles span:nth-child(3){
+width:90px;
+height:90px;
+left:55%;
+animation-duration:15s;
+}
+
+.circles span:nth-child(4){
+width:140px;
+height:140px;
+left:75%;
+animation-duration:25s;
+}
+
+.circles span:nth-child(5){
+width:100px;
+height:100px;
+left:90%;
+animation-duration:20s;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+20%{opacity:1;}
+80%{opacity:1;}
+100%{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.7);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+color:white;
+font-size:30px;
+font-weight:700;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+}
+
+nav a:hover{
+color:#60a5fa;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:120px 8%;
+color:white;
+}
+
+.hero-content{
+max-width:600px;
+}
+
+.hero-content h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+line-height:1.8;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#2563eb;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+.hero-image img{
+width:450px;
+border-radius:20px;
+}
+
+
+.about{
+padding:80px 8%;
+background:rgba(255,255,255,.9);
+}
+
+.about-container{
+display:flex;
+align-items:center;
+gap:50px;
+}
+
+.about-image img{
+width:350px;
+border-radius:20px;
+}
+
+.about-content h2{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.line{
+width:80px;
+height:4px;
+background:#2563eb;
+margin-bottom:20px;
+}
+
+.about-content p{
+line-height:1.8;
+margin-bottom:15px;
+}
+
+.features{
+padding:80px 8%;
+text-align:center;
+color:white;
+}
+
+.features h2{
+margin-bottom:40px;
+font-size:40px;
+}
+
+.feature-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.card{
+width:280px;
+background:white;
+color:black;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.courses{
+padding:80px 8%;
+text-align:center;
+background:rgba(255,255,255,.9);
+}
+
+.courses h2{
+margin-bottom:30px;
+}
+
+.course-box{
+display:inline-block;
+padding:12px 25px;
+margin:10px;
+background:#2563eb;
+color:white;
+border-radius:25px;
+}
+
+.contact{
+padding:80px 8%;
+text-align:center;
+background:#f5f5f5;
+}
+
+.contact input,
+.contact textarea{
+width:100%;
+max-width:600px;
+padding:15px;
+margin:10px 0;
+}
+
+.contact button{
+padding:15px 35px;
+background:#2563eb;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-image{
+    padding:15px;
+    border-radius:35px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+}
+
+.hero-image img{
+    display:block;
+    width:450px;
+    border-radius:25px;
+}
+}
+
+
+.about-container{
+flex-direction:column;
+text-align:center;
+}
+
+
+
+</style>
+</head>
+
+<body>
+
+<div class="circles">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+<header>
+<div class="logo">AI Learning Hub</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#features">Features</a>
+<a href="#courses">Courses</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+<h1>Artificial Intelligence Learning Hub</h1>
+
+<p>
+A platform designed for students who want to learn
+Artificial Intelligence, Machine Learning, Python,
+Data Science, and Web Development through practical
+projects and hands-on learning.
+</p>
+
+<a href="#courses" class="btn">Start Learning</a>
+</div>
+
+<div class="hero-image">
+<img src="hero.png" alt="AI">
+</div>
+
+</section>
+
+<section class="about" id="about">
+
+<div class="about-container">
+
+<div class="about-image">
+<img src="about.png" alt="About">
+</div>
+
+<div class="about-content">
+<h2>ABOUT AI HUB</h2>
+
+<div class="line"></div>
+
+<p>
+AI Learning Hub was created to help students understand
+emerging technologies through simple explanations and
+practical project-based learning.
+</p>
+
+<p>
+The platform focuses on skill development, project building,
+and gaining experience with tools commonly used in the industry.
+</p>
+
+<a href="#" class="btn">Learn More</a>
+
+</div>
+</div>
+</section>
+
+<section class="features" id="features">
+
+<h2>FEATURES</h2>
+
+<div class="feature-container">
+
+<div class="card">
+<h3>Interactive Learning</h3>
+<p>Concepts are explained using examples and small activities.</p>
+</div>
+<div class="card">
+<h3>Real Projects</h3>
+<p>Work on projects that help strengthen technical skills.</p>
+</div>
+<div class="card">
+<h3>Guided Learning</h3>
+<p>Structured learning path designed for beginners and students.</p>
+</div>
+
+</section>
+
+<section class="courses" id="courses">
+
+<h2>POPULAR COURSES</h2>
+<button onclick="sendMessage()"></button>
+<div class="course-box">Python</div>
+<div class="course-box">Machine Learning</div>
+<div class="course-box">Web Development</div>
+<div class="course-box">Data Science</div>
+<div class="course-box">Deep Learning</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>CONTACT US</h2>
+
+<input type="text" placeholder="Your Name"><br>
+<input type="email" placeholder="Your Email"><br>
+
+<textarea rows="5" placeholder="Your Message"></textarea><br>
+
+<button onclick="sendMessage()">Send Message</button>
+
+</section>
+<script>
+function sendMessage() {
+    alert("Thank you! Your message has been submitted successfully.");
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const courses = document.querySelectorAll(".course-box");
+
+    courses.forEach(course => {
+        course.addEventListener("click", function () {
+
+            this.classList.add("fly");
+
+            setTimeout(() => {
+                this.classList.remove("fly");
+            }, 1000);
+
+        });
+    });
+
+});
+</script>
+
+<footer>
+<p>Designed as a learning platform for AI and emerging technologies © 2025</p>
+</footer>
+</body>
+</html> 

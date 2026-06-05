@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spoorthi Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    background:rgba(15,23,42,0.95);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    z-index:1000;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:700;
+}
+
+
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#06B6D4;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:120px 8%;
+    background:linear-gradient(135deg,#0F172A,#2563EB,#8B5CF6);
+    color:white;
+}
+
+.hero-content{
+    max-width:600px;
+}
+
+.hero-content h3{
+    font-size:25px;
+}
+
+.hero-content h1{
+    font-size:70px;
+    margin:10px 0;
+}
+
+.hero-content p{
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    background:linear-gradient(45deg,#06B6D4,#3B82F6);
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.4s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+.hero-image img{
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    box-shadow:0 0 25px rgba(255,255,255,0.3);
+}
+
+h2{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:30px;
+    color:#0F172A;
+}
+
+h2::after{
+    content:'';
+    width:80px;
+    height:4px;
+    background:#2563EB;
+    display:block;
+    margin:10px auto;
+    border-radius:10px;
+}
+
+.about{
+    padding:90px 8%;
+    background:linear-gradient(135deg,#E0EAFC,#CFDEF3);
+}
+
+.about-container{
+    display:flex;
+    align-items:center;
+    gap:50px;
+}
+
+.about img{
+    width:300px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.about p{
+    line-height:1.8;
+    font-size:18px;
+}
+
+.skills{
+    padding:90px 8%;
+    background:linear-gradient(135deg,#F6D365,#FDA085);
+    text-align:center;
+}
+
+.skill-box{
+    display:inline-block;
+    padding:12px 25px;
+    margin:10px;
+    border-radius:30px;
+    background:white;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.skill-box:hover{
+    transform:scale(1.1);
+}
+
+.projects{
+    padding:90px 8%;
+    background:linear-gradient(135deg,#A18CD1,#FBC2EB);
+}
+
+.project-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.project-card{
+    width:350px;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    transition:0.4s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+.project-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.project-card h3{
+    padding:15px;
+    color:#2563EB;
+}
+
+.project-card p{
+    padding:0 15px 20px;
+    line-height:1.7;
+}
+
+.resume{
+    padding:90px 8%;
+    text-align:center;
+    background:linear-gradient(135deg,#84FAB0,#8FD3F4);
+}
+
+.contact{
+    padding:90px 8%;
+    text-align:center;
+    color:white;
+    background:linear-gradient(135deg,#141E30,#243B55);
+}
+
+.contact p{
+    font-size:18px;
+    margin:10px 0;
+}
+
+footer{
+    background:#0F172A;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:10px;
+}
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-image img{
+    width:250px;
+    height:250px;
+    margin-top:30px;
+}
+
+.about-container{
+    flex-direction:column;
+    text-align:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Spoorthi</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <h3>Hello, I'm</h3>
+        <h1>Spoorthi</h1>
+
+        <p>
+            Computer Science Student | Web Developer |
+            Machine Learning Enthusiast passionate about
+            creating innovative and user-friendly applications. I enjoy building responsive websites, developing intelligent applications, and solving real-world problems through technology.
+        </p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="profile.jpg" alt="Profile">
+    </div>
+
+</section>
+
+<section class="about" id="about">
+
+<h2>About Me</h2>
+
+<div class="about-container">
+
+    <img src="profile.jpg" alt="Profile">
+
+    <p>
+        I am a Computer Science student with a strong interest in
+        Web Development, Software Engineering, and Machine Learning.
+        I enjoy designing responsive websites and developing
+        intelligent applications that solve real-world problems.
+        I continuously learn new technologies and improve my skills.
+    </p>
+
+</div>
+
+</section>
+
+<section class="skills" id="skills">
+
+<h2>My Skills</h2>
+
+<div class="skill-box">HTML</div>
+<div class="skill-box">CSS</div>
+<div class="skill-box">JavaScript</div>
+<div class="skill-box">Java</div>
+<div class="skill-box">Python</div>
+<div class="skill-box">MySQL</div>
+<div class="skill-box">Machine Learning</div>
+
+</section>
+
+<section class="projects" id="projects">
+
+<h2>Projects</h2>
+
+<div class="project-container">
+
+    <div class="project-card">
+
+        <img src="notifysmart.jpg" alt="NotifySmart">
+
+        <h3>NotifySmart</h3>
+
+        <p>
+            NotifySmart is a smart notification management system
+            that organizes and prioritizes notifications,
+            helping users receive important updates efficiently.
+        </p>
+
+    </div>
+
+    <div class="project-card">
+
+        <img src="fashion.jpg" alt="Fashion Recommendation System">
+
+        <h3>Fashion Recommendation System</h3>
+
+        <p>
+            A machine learning based recommendation system that
+            suggests fashion products according to user preferences,
+            trends, and previous selections.
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+<section class="resume" id="resume">
+
+<h2>Resume</h2>
+
+<p>Click below to download my resume.</p>
+
+<br>
+
+<a href="resume.pdf" class="btn">
+Download Resume
+</a>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2 style="color:white;">Contact Me</h2>
+
+<p>Email: spoorthimanda@gmail.com</p>
+<p>Phone: +91 9866879093</p>
+
+</section>
+
+<footer>
+
+<p>Designed & Developed by Manda Spoorthi © 2025</p>
+
+
+</footer>
+
+</body>
+</html>
